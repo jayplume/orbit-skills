@@ -1,0 +1,10 @@
+{
+  "name": "orbit-crew",
+  "version": "1.0.0",
+  "description": "Orbit's crew skills: plan Jira work as Orbit Lead, and write QA test plans, frontend plans and docs that wait in Orbit for human review. Includes Orbit's Forge MCP server.",
+  "author": { "name": "Orbit" },
+  "homepage": "https://jayplume.github.io/orbit-for-jira/",
+  "repository": "https://github.com/jayplume/orbit-skills",
+  "license": "MIT",
+  "keywords": ["jira", "atlassian", "forge", "rovo", "mcp", "agent-skills"]
+}

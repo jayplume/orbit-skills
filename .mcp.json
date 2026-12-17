@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "orbit": {
+      "type": "http",
+      "url": "https://mcp.atlassian.com/forge/c9924b09-8dac-4f94-951e-e28a9006d6e5"
+    }
+  }
+}

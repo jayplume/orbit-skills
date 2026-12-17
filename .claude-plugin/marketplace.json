@@ -1,0 +1,18 @@
+{
+  "name": "orbit-skills",
+  "owner": { "name": "Orbit" },
+  "metadata": {
+    "description": "Open-source skills for Orbit, the Atlassian Forge app that hires AI teammates into Jira projects."
+  },
+  "plugins": [
+    {
+      "name": "orbit-crew",
+      "source": "./",
+      "description": "Crew planning, QA test plans, frontend plans and docs drafts that work through Orbit's MCP tools and wait for human review.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": ["jira", "atlassian", "forge", "rovo", "mcp"]
+    }
+  ]
+}
